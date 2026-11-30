@@ -1,0 +1,59 @@
+{
+  "created": "2026-10-30T23:50:24",
+  "source_raw_csv": "C:\\Users\\deadk\\OneDrive\\Desktop\\lab06\\sessions\\gait_20261030_234512_raw.csv",
+  "source_results_csv": "C:\\Users\\deadk\\OneDrive\\Desktop\\lab06\\results\\exploration_results.csv",
+  "selection_method": "first ranked row",
+  "configuration": {
+    "config_id": "gyro_magnitude__none__window_150ms__hop_50ms__percentile_99__peakgap_500ms",
+    "signal_name": "gyro_magnitude",
+    "filter_kind": "none",
+    "filter_value": 0.0,
+    "filter_order": 0,
+    "energy_window_ms": 150,
+    "energy_hop_ms": 50,
+    "threshold_kind": "percentile",
+    "threshold_value": 99.0,
+    "peak_distance_ms": 500,
+    "filter_spec": {
+      "kind": "none",
+      "cutoff_or_samples": 0.0,
+      "order": 0
+    },
+    "threshold_spec": {
+      "kind": "percentile",
+      "value": 99.0
+    }
+  },
+  "selected_metrics": {
+    "config_id": "gyro_magnitude__none__window_150ms__hop_50ms__percentile_99__peakgap_500ms",
+    "signal_name": "gyro_magnitude",
+    "filter_kind": "none",
+    "filter_value": 0.0,
+    "filter_order": 0,
+    "energy_window_ms": 150,
+    "energy_hop_ms": 50,
+    "threshold_kind": "percentile",
+    "threshold_value": 99,
+    "peak_distance_ms": 500,
+    "sensor_role": "LEFT_SHANK",
+    "sample_rate_hz": 104.01497815686407,
+    "threshold_high": 1649.0116196093957,
+    "threshold_low": 1649.0116196093957,
+    "stationary_events": 0,
+    "normal_events": 28,
+    "simulated_events": 13,
+    "normal_events_per_minute": 57.12493079553175,
+    "simulated_events_per_minute": 26.41005304764127,
+    "plausible_interval_fraction": 0.9743589743589745,
+    "walking_still_energy_ratio": 53.48143564654435,
+    "screening_score": 0.9910228771377748,
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": NaN,
+    "recall": NaN,
+    "f1": NaN,
+    "timing_mae_s": NaN
+  },
+  "detected_event_count": 41
+}
