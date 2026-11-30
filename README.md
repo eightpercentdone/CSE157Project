@@ -1,3 +1,5 @@
+commit test -- foo
+
 # Gait detection - XIAO MG24 Sense (Labs 6, 9 and 10 combined)
 
 Record walking -> filter -> FFT + features -> SVM -> normal vs. abnormal gait.
